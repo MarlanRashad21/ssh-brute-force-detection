@@ -60,7 +60,7 @@ sudo systemctl status ssh
 Created a dedicated, non-privileged test account
 named soclab for controlled authentication testing.
 
-![Test Account Creation](02-test-account-creation.png)
+![Test Account Creation](02-soclab-user-creation.png)
 
 ## 4. Brute-Force Simulation
 
